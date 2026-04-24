@@ -36,3 +36,20 @@ Backend for a role-based food ordering system featuring comprehensive RBAC (Role
 - `POST /orders/cancel`
 - `POST /orders/checkout`
 - `POST /payment`
+
+## 🧠 Role-Based Access
+
+- Admin:
+  - Full access (orders, payment, cancel, checkout)
+
+- Manager:
+  - Can create, cancel, checkout orders
+  - Cannot manage payment
+
+- Member:
+  - Can only create orders
+  - Cannot cancel or checkout
+
+## 🌍 Country-Based Access
+
+Users can only view restaurants from their assigned country (India / America).
